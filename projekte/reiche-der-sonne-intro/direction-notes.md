@@ -3,3 +3,4 @@
 - 2026-12-13: Nutzer: „OK erstelle das Intro so wie du es vorschlägst“ → Vorschläge aus dem Produktionsplan übernommen (Brand film, 16:9, 54 s, Codex-Stil als Layered parallax).
 - 2026-12-13: Material aus dem Spiel-Artefakt übernommen: Chronikbilder mx1–mx11, ma1, ma5, ma10; App-Icon (SVG); Einheiten-Atlas Mexica und Kastilien.
 - 2026-12-13: Palette aus Icon und CSS: Pergament #ecd9ae / #f3e4c2, Zinnober #b5402a, Gold #e8b42a, Türkis #2e8b8a, Tinte #1b120a, Braun #6a4a25.
+- 2026-12-13: Nutzer wählt **Richtung C – Vom Codex ins Spiel** (options-direction-v0.1). Skript v0.1 als Arbeitsgrundlage, noch nicht ausdrücklich freigegeben.
