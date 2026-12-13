@@ -1,0 +1,65 @@
+{
+  "kind": "options",
+  "title": "Reiche der Sonne – Intro",
+  "version": "v0.1",
+  "date": "2026-12-13",
+  "decision": "Richtung",
+  "frames_dir": "options-direction-v0.1",
+  "summary": "Drei Richtungen mit unterschiedlicher Grundidee, alle aus den eigenen Chronikbildern des Spiels und der Sonnenscheibe des Spiel-Icons. Gezeigt ist jeweils die Eröffnung. Schrift: Georgia wie im Spiel (hier im Container durch eine ähnliche Serifenschrift ersetzt).",
+  "options": [
+    {
+      "key": "A",
+      "name": "Die lebende Chronik",
+      "from": "Layered parallax mit dem eigenen Codex-Pergament-Stil",
+      "summary": "Der ganze Film ist ein einziges Codex-Blatt. Die Kamera fährt von Feld zu Feld; jedes Feld erwacht kurz (Wasser, Feuer, Vögel – wie die Effekte der Spiel-Chroniken). Am Ende landet sie auf dem leeren Feld, das der Spieler füllt.",
+      "frames": [{"id": "A01a", "label": "Anfang 01: Vier Welten"}, {"id": "A02b", "label": "Ende 02: Fünfte Sonne"}],
+      "recommended": true,
+      "plan": {
+        "Die Idee": "Die Chronik der Reiche der Sonne wird vor deinen Augen gelesen – und ihr letztes Feld ist leer, bis du Reiche der Sonne spielst.",
+        "Das Spiel an der Wendung": "Die Chronik ist das eigene Erzählmittel des Spiels; das leere Ausblick-Feld gibt es in jeder Missionschronik.",
+        "Medien": "Hauptmedium: die Chronikbilder (über 80 %), in Ebenen zerlegt. Einschub: die Sonnenscheibe des Icons als gezeichnete Form (Erzählfaden).",
+        "Zeichenstil": "Codex-Pergament: Tintenkontur, Zinnober, Gold, Türkis auf Pergament #ecd9ae; rote Strichlinien zwischen den Feldern.",
+        "Durchgehendes Element": "Die Sonnenscheibe wandert auf der oberen Randlinie mit: gezeichnet → gold → verfinstert → kehrt zurück → wird zum Icon.",
+        "Übergang zwischen den Ideen": "Eine durchgehende Kamerafahrt über ein Blatt, mit wechselnder Bewegung (Gleiten, Hineinfahren, Herausziehen); harter Schnitt nur bei der Wendung.",
+        "Schlusszeile": "Wie die Chronik endet, entscheidest du."
+      }
+    },
+    {
+      "key": "B",
+      "name": "Die Fünfte Sonne",
+      "from": "Cut-out graphic / Shape morphing mit den Chronikbildern",
+      "summary": "Eine große Sonnenscheibe steht fest im Bild, auf Tintenschwarz. In ihrem Inneren wechseln die Reiche wie durch ein Fenster; der Strahlenkranz rückt bei jedem Bild weiter wie ein Kalender. Bei der Wendung verfinstert sie sich.",
+      "frames": [{"id": "B01a", "label": "Anfang 01: Vier Welten"}, {"id": "B03a", "label": "03: Reiche wachsen"}],
+      "plan": {
+        "Die Idee": "Alles in Reiche der Sonne geschieht unter der Fünften Sonne – solange sie scheint.",
+        "Das Spiel an der Wendung": "Die Sonne des Spiel-Icons verfinstert sich, als die Fremden kommen; am Ende kehrt sie als Icon zurück.",
+        "Medien": "Hauptmedium: die Sonnenscheibe als Grafik; Einschübe: Ausschnitte der Chronikbilder im Kreis.",
+        "Zeichenstil": "Flache, kräftige Papierformen der Icon-Sonne; Codex-Bilder nur im Sonnenfenster.",
+        "Durchgehendes Element": "Die Sonnenscheibe selbst, in fester Position.",
+        "Übergang zwischen den Ideen": "Fester Anker: das Fensterbild wechselt im Takt, die Strahlen rücken eine Stufe weiter.",
+        "Schlusszeile": "Wie die Chronik endet, entscheidest du."
+      }
+    },
+    {
+      "key": "C",
+      "name": "Vom Codex ins Spiel",
+      "from": "Layered parallax + die Original-Sprites des Spiels",
+      "summary": "Die Codex-Figuren laufen über den Rand ihres Feldes und werden zu den Einheiten des Spiels. Die zweite Hälfte zeigt echte Spielszenen. Zeigt am deutlichsten, was man spielt – braucht aber eine Bildschirmaufnahme des Spiels.",
+      "frames": [{"id": "C01a", "label": "Anfang 01: Vier Welten"}, {"id": "C03b", "label": "Ende 03: Figuren werden Einheiten"}],
+      "plan": {
+        "Die Idee": "Die Geschichte aus der Chronik wird in Reiche der Sonne spielbar.",
+        "Das Spiel an der Wendung": "Ab der Mitte übernimmt das echte Spiel: Dorf, Armeen, die Schiffe der Fremden.",
+        "Medien": "Erste Hälfte Chronikbilder, zweite Hälfte Bildschirmaufnahmen des Spiels (fehlen noch). Verbindung: die Sprites.",
+        "Zeichenstil": "Codex-Pergament; das Spiel in seinem eigenen Look.",
+        "Durchgehendes Element": "Der gestrichelte Wanderpfad aus der Chronik, der zur Marschroute im Spiel wird.",
+        "Übergang zwischen den Ideen": "Eine Figur oder der Pfad trägt jeden Übergang vom Blatt ins Spiel.",
+        "Schlusszeile": "Wie die Chronik endet, entscheidest du."
+      }
+    }
+  ],
+  "questions": [
+    "Welche Richtung: A, B oder C?",
+    "Passt der Skriptentwurf (script.md), oder hast du eigene Zeilen?",
+    "Für C: Kannst du eine Bildschirmaufnahme des Spiels (1920×1080, 1–2 Minuten) liefern?"
+  ]
+}
