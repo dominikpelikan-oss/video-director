@@ -6,3 +6,4 @@
 - 2026-12-13: Nutzer wählt **Richtung C – Vom Codex ins Spiel** (options-direction-v0.1). Skript v0.1 als Arbeitsgrundlage, noch nicht ausdrücklich freigegeben.
 - 2026-12-13: Spielaufnahmen kommen aus **Version 0.9.85** (APK, privat abgelegt im Repo reiche-der-sonne-build, Release v0.9.85). Grafik vom Nutzer bestätigt. Chronikbilder unverändert; Figuren-Atlanten neu.
 - 2026-12-13: Vorgabe des Nutzers: **Einheiten dürfen den Tempelplatz nie verdecken** – Armeen stehen seitlich oder dahinter, mit Abstand, nicht davor.
+- 2026-12-14: Spielaufnahmen v0.2 nach Rückmeldung: **Spieltempo 0,5×** für alle Szenen (das Spiel läuft ruhiger als 1×-Aufnahme); **Kastilier ohne Dorfbewohner** (diese Einheit haben sie nicht). Nutzer gibt frei: „Wenn du das alles angepasst hast, kannst du weitermachen.“ Skript v0.1 gilt damit als Arbeitsgrundlage fürs Storyboard.

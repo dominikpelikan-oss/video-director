@@ -15,14 +15,14 @@ if(!only||only==='g1')out.push(await record(p,'g1-stadt',7,`glide(${cx-60},${cy-
 // Marsch durch einen freien Korridor nahe der Stadt
 if(!only||only==='g2'){const K=await p.evaluate(()=>{const f=findField(14,3,C0[0]+16,C0[1]-10,60);if(!f)return null;const[x,y]=f;
   const T=['jaguar','eagle','jaguar','eagle','spear','spear','spear','spear','atlatl','atlatl','atlatl','atlatl','jaguar','eagle','spear','atlatl'];
-  window.ARMY=army(0,T,x,y,4,1.0);marchTo(ARMY,x+12,y,4,1.0);SET.speed=.32;return f});
- console.log('korridor',K);if(K){await p.wait(600);out.push(await record(p,'g2-marsch',5,`glide(${(K[0]+2)*32},${(K[1]+1)*32},${(K[0]+12)*32},${(K[1]+1)*32},2.3,2.4,5000)`));await p.evaluate(()=>{SET.speed=1});await p.evaluate(()=>{__stopF=true});}}
+  window.ARMY=army(0,T,x,y,4,1.0);marchTo(ARMY,x+12,y,4,1.0);return f});
+ console.log('korridor',K);if(K){await p.wait(400);out.push(await record(p,'g2-marsch',5,`follow(()=>ARMY,2.4,40,0)`));;await p.evaluate(()=>{__stopF=true});}}
 // Schlacht auf offenem Feld gegen Purépecha
 if(!only||only==='g3'){const F=await p.evaluate(()=>{const f=findField(16,6,40,30,60);if(!f)return null;const[x,y]=f;
   const A=army(0,['jaguar','eagle','jaguar','eagle','spear','spear','spear','spear','atlatl','atlatl','atlatl','atlatl'],x,y,3,1.2);
-  const E=army(1,['uacusecha','uacusecha','uacusecha','spear','spear','spear','spear','atlatl','atlatl','atlatl','spear','uacusecha'],x+13,y,3,1.2);
-  window.BATTLE=A.concat(E);for(const u of BATTLE){u.maxhp*=3;u.hp=u.maxhp}for(const u of A)orderMove(u,(x+8)*32,(y+2)*32);for(const u of E)orderMove(u,(x+8)*32,(y+2)*32);
-  setTimeout(()=>{for(const u of A){const t=E[u.id%E.length];if(t&&!t.dead)orderAttack(u,t)}for(const u of E){const t=A[u.id%A.length];if(t&&!t.dead)orderAttack(u,t)}},1400);return f});
+  const E=army(1,['uacusecha','uacusecha','uacusecha','spear','spear','spear','spear','atlatl','atlatl','atlatl','spear','uacusecha'],x+9,y,3,1.2);
+  window.BATTLE=A.concat(E);for(const u of BATTLE){u.maxhp*=3;u.hp=u.maxhp}for(const u of A)orderMove(u,(x+6)*32,(y+2)*32);for(const u of E)orderMove(u,(x+6)*32,(y+2)*32);
+  setTimeout(()=>{for(const u of A){const t=E[u.id%E.length];if(t&&!t.dead)orderAttack(u,t)}for(const u of E){const t=A[u.id%A.length];if(t&&!t.dead)orderAttack(u,t)}},2200);return f});
  console.log('feld',F);if(F)out.push(await record(p,'g3-schlacht',6,`follow(()=>BATTLE,2.7,0,0)`));await p.evaluate(()=>{__stopF=true});}
 // Nacht bricht herein über der Stadt
 if(!only||only==='g4'){await p.evaluate(([cx,cy])=>{cam(cx,cy,2.6);FOTO_TOD=.7},[cx,cy]);
