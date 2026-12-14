@@ -161,3 +161,15 @@ Musik: Zeitkarte und Prompts in `music-prompts.md`; Pausen und Einsätze werden 
 - Zeile 06 kommt bei 29,1 statt 29,2 (Lesezeit).
 - Alle Zeilen 58 px (Prüfung: eine Größe je Rolle).
 - g4 enger gefasst (1,3×, 160 px tiefer): Tempel unter der Zeile.
+
+## Vollversion v1.0 (14.12.2026) – weichere Übergänge auf Wunsch des Nutzers
+- **Keine harten Schnitte mehr.** Der ganze Film ist eine Kamerafahrt über die Chronik: im Spielteil liegen alle Aufnahmen als Felder (12 px Rand, roter Strich) auf einem Codex-Band, die Kamera schiebt sich von Feld zu Feld (`power3.inOut`; 0,6 s in 05–07, dann 0,45 / 0,4 / 0,4 / 0,35 s in den beschleunigenden Einheiten).
+- Die Zeilen auf dem Spiel gehören zu ihrem Feld und gehen mit ihm hinaus.
+- 01→02: Station 01 liegt links von Station 02; Schwenk nach rechts, die Scheibe fährt bildfest mit und wird gold; bei 10,0 unsichtbarer Tausch gegen die Scheibe auf dem Blatt.
+- 05: Zeile bei 22,6; roter Marschpfad gestrichen (lief am Ende über den See).
+- 06: Zeile bei 29,3, Komet und Eule ab 29,6; 06 endet bei 32,3 (Lesezeit), 07 beginnt bei 32,3.
+- 07: Teilung bei 37,0 (Chronik links, Spiel rechts); 39,0 Kamera fährt ins Spielfeld; Einheiten g6 1,4 → Nachtschlacht 1,1 → Stützpunkt 1,0 → Bücher 0,8 → Kirche 0,7 s (endet 44,0). Die Zahlen im Plan v0.2 ergaben 5,7 s für 5,0 s und sind damit ersetzt.
+- 08: Rückzug vom Kirchenfeld auf das Blatt mit leerem Feld, Jaguarkrieger wendet sich bei 46,2.
+- 09: Blatt tritt zurück und blendet aus, Pyramide erscheint, Scheibe sinkt ein (`back.out(1.4)`), Titel 51,1, Unterzeile 51,4, Standbild bis 54,4.
+- Sonnenscheibe mit 7 Strahlen wie im Spiel-Icon (statt 12).
+- Ohne Ton; Musik und Geräusche legt der Nutzer später an.

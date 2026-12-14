@@ -13,3 +13,4 @@
 - 2026-12-14: Bewegungsplan v0.1 (motion-spec.md), Tonplan (vier Geräusche, Musikpause 29–32 s) und vier Suno-Prompts (music-prompts.md) geschrieben; Storyboard v0.3 mit --strict gebaut. Offen: 54,0 oder 54,4 s.
 - 2026-12-14: Bewegungs- und Tonplan **freigegeben**; Film auf **54,4 s** verlängert (Titel-Standbild bis 54,4). Weiter mit Stufe 8 (Animationstest).
 - 2026-12-14: Animationstest v0.1 (Szenen 03–06, Filmzeit 10–32 s) gebaut und gerendert; Render-Check, Schnittstreifen, Aktionsprüfung bestanden. Noch ohne Musik.
+- 2026-12-14: Ganzer Film v1.0 (54,4 s) gebaut: weichere Übergänge (Kamera schiebt sich über ein Codex-Band statt harter Schnitte), ohne Ton (Nutzer legt Ton später selbst an). Render-Check, Übergangsstreifen bestanden.
