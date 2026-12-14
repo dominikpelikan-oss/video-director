@@ -4,3 +4,5 @@
 - 2026-12-13: Material aus dem Spiel-Artefakt übernommen: Chronikbilder mx1–mx11, ma1, ma5, ma10; App-Icon (SVG); Einheiten-Atlas Mexica und Kastilien.
 - 2026-12-13: Palette aus Icon und CSS: Pergament #ecd9ae / #f3e4c2, Zinnober #b5402a, Gold #e8b42a, Türkis #2e8b8a, Tinte #1b120a, Braun #6a4a25.
 - 2026-12-13: Nutzer wählt **Richtung C – Vom Codex ins Spiel** (options-direction-v0.1). Skript v0.1 als Arbeitsgrundlage, noch nicht ausdrücklich freigegeben.
+- 2026-12-13: Spielaufnahmen kommen aus **Version 0.9.85** (APK, privat abgelegt im Repo reiche-der-sonne-build, Release v0.9.85). Grafik vom Nutzer bestätigt. Chronikbilder unverändert; Figuren-Atlanten neu.
+- 2026-12-13: Vorgabe des Nutzers: **Einheiten dürfen den Tempelplatz nie verdecken** – Armeen stehen seitlich oder dahinter, mit Abstand, nicht davor.
