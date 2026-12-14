@@ -1,9 +1,9 @@
-# Bewegungsplan v0.1 – Intro „Reiche der Sonne“ (Richtung C)
+# Bewegungsplan v0.2 – Intro „Reiche der Sonne“ (Richtung C)
 
 Stand 14.12.2026 · Grundlage: Storyboard v0.2 (freigegeben) · Bau: HyperFrames 0.10.43 (GSAP: set/to/fromTo; opacity, x, y, scale, rotation, width, height)
 
 ## Kurzfassung
-- **Länge bleibt 54,0 s.** Keine Szene muss länger werden: jede Zeile hat ihre Lesezeit, jede Szene endet mit mindestens 1,0 s stillem Halten.
+- **Länge 54,4 s** (freigegeben 14.12.2026): das Titel-Standbild hält bis 54,4, damit die Unterzeile ihre 3,0 s Lesezeit hat. Jede Szene endet mit mindestens 1,0 s stillem Halten.
 - **Zwei Welten, je eine Art Wechsel.** 01–04 und 08–09 sind *ein* Chronikblatt, über das die Kamera von Station zu Station fährt (spatial-pan-stations); dort gibt es keine Schnitte, nur Kamerafahrten. 05–07 sind Spielaufnahmen, dort ist der **harte Schnitt auf Bewegung** die eine Art Wechsel (Brand-Film-Regel). Übergänge zwischen den Welten tragen immer der rote Rand oder der rote Pfad.
 - **Größte Konflikte mit der Bibliothek** (Abschnitt „Konflikte“): Storyboard sah langsames Hineinfahren auf stehenden Bildern vor (01, 08) → gestrichen, Halte sind still. Szene 07 beschleunigt jetzt nach Plan (1,6 s → 0,8 s je Einstellung).
 - **Ton:** Musik aus Suno (Prompts in `music-prompts.md`), eine harte Musikpause in 06, vier echte Geräusche (Tonplan unten). Kein Ton auf Text oder Logo.
@@ -19,10 +19,10 @@ Stand 14.12.2026 · Grundlage: Storyboard v0.2 (freigegeben) · Bau: HyperFrames
 | 06 | Zeichen | 29,0–32,0 | 29,0–32,0 | Stopp (einmal im Film) | Stille |
 | 07 | Die Fremden | 32,0–44,0 | 32,0–44,0 | comparison-split + beschleunigende Einheiten | immer schneller |
 | 08 | Leeres Blatt | 44,0–49,5 | 44,0–49,5 | titlecard-reveal (eine ruhige Bewegung, dann Halten) | still |
-| 09 | Titel | 49,5–54,0 | 49,5–54,0 | logo-assemble-lockup | Abschluss |
+| 09 | Titel | 49,5–54,0 | 49,5–54,4 | logo-assemble-lockup | Abschluss |
 
 ## Hausregeln für diesen Film
-- **Zeilen:** eine Heimatposition: Bildmitte, Oberkante 490–500 px (45–46 %), zentriert, 58–60 px Georgia. Auf Pergament Tinte #1b120a, auf Spiel und auf dunklem Pergament hell #f3e4c2 mit weichem dunklem Schatten. Ankunft: **ganze Zeile**, Deckkraft 0→1 und y +12→0 in 0,35 s `power2.out`. Bei hartem Schnitt schneidet die Zeile mit dem Bild, die neue Zeile kommt 0,2 s später. Abgang: nur mit der Kamera oder auf dem Schnitt; Ausnahme 06 (Zeile bleibt in die Stille hinein stehen).
+- **Zeilen:** eine Heimatposition: Bildmitte, Oberkante 490–500 px (45–46 %), zentriert, 58 px Georgia (eine Größe im ganzen Film). Auf Pergament Tinte #1b120a, auf Spiel und auf dunklem Pergament hell #f3e4c2 mit weichem dunklem Schatten. Ankunft: **ganze Zeile**, Deckkraft 0→1 und y +12→0 in 0,35 s `power2.out`. Bei hartem Schnitt schneidet die Zeile mit dem Bild, die neue Zeile kommt 0,2 s später. Abgang: nur mit der Kamera oder auf dem Schnitt; Ausnahme 06 (Zeile bleibt in die Stille hinein stehen).
 - **Lesezeiten** (1,0 s + 0,045 s/Zeichen): 01 2,6 s · 02 2,6 s · 03 2,1 s · 05 2,5 s · 06 2,5 s · 07 2,5 s · 08 2,7 s · Titel 1,7 s, Unterzeile 3,0 s. Alle eingehalten (Tabellen unten).
 - **Kamera:** eine virtuelle Kamera über dem Chronikblatt (eine große Ebene 5760×3240 px, Kamera = Verschiebung + Maßstab der Ebene). Gleiten `power2.inOut`, Zoom auf ein Ziel `power3.inOut`, Ankommen/Zurückziehen `expo.out`. Fahrten 1,0–1,6 s, keine über 2,5 s.
 - **Tiefe:** die zweite Reihe des Blatts liegt 4 px unscharf und auf 0,55 Deckkraft; sie wird scharf, wenn die Kamera dort ankommt (Unschärfe vorher vollständig entfernt).
@@ -57,18 +57,19 @@ Stand 14.12.2026 · Grundlage: Storyboard v0.2 (freigegeben) · Bau: HyperFrames
 | Zeit | Was passiert | Form/Regel | Dauer · Kurve |
 |---|---|---|---|
 | 10,00 | (Übergang) Kamera fährt abwärts in die zweite Reihe; mx1-Wanderung wird scharf | Gleiten nach unten | 1,0 · `power3.inOut` |
-| 10,30 | Zeile „Unter ihr wachsen Reiche.“ | ganze Zeile | 0,35 · `power2.out` |
+| 10,00 | Zeile 02 verlässt das Bild mit der Fahrt (gleiche Kurve, ohne Größenänderung) | Abgang mit der Kamera | 1,0 · `power3.inOut` |
+| 11,00 | Zeile „Unter ihr wachsen Reiche.“ – liegt auf dem Blatt, erst wenn die Kamera steht (Test v0.1: bei 10,3 lag sie kurz über dem Feld) | ganze Zeile | 0,35 · `power2.out` |
 | 10,60 | Der rote Pfad zeichnet sich aus dem Feld heraus über das leere Pergament | Strich zeichnen | 1,8 · `power1.inOut` |
 | 12,80 | Erste Codex-Figur tritt über den Feldrand und wird zur Spielfigur (Speerkämpfer); dann alle 0,35 s eine: Jaguar, Adler, Dorfbewohner | stetiger Aufbau (einzeln lesbar) | je Schritt 0,4 · `power2.out` (kleiner Hüpfer y −6) |
-| 13,40 | Kamera schwenkt mit den Figuren nach rechts, dem Pfad nach | Folgen | 1,4 · `power2.inOut` |
-| 14,80–16,00 | Halten: Figuren stehen auf dem Pfad; Zeile 5,3 s sichtbar | Halten ≥ 1,0 s | – |
+| 13,40 | Kamera schwenkt mit den Figuren nach rechts, dem Pfad nach; die Zeile geht mit dem Blatt links hinaus (sichtbar 11,35–13,9 = 2,5 s, braucht 2,1). Test v0.1: bildfest lief eine Figur durch die Zeile | Folgen | 1,4 · `power2.inOut` |
+| 14,80–16,00 | Halten: Figuren stehen auf dem Pfad, rechts das Codex-Feld mit dem Spiel (erstes Bild von g1; der Clip läuft ab 15,1) | Halten ≥ 1,0 s | – |
 
 ### 04 Arbeit und Handel — 16,0–22,0 s (6,0 s)
 | Zeit | Was passiert | Form/Regel | Dauer · Kurve |
 |---|---|---|---|
 | 16,00 | (Übergang) Die Figuren laufen in ein neues Codex-Feld; darin läuft schon Clip g1 (Mexica-Stadt) | Carry: Pfad und Figuren | 0,9 · `power2.in` |
-| 16,40 | Kamera fährt in das Feld hinein, bis das Spiel das Bild füllt; der Feldrand wird zum dünnen roten Bildrand | Hineinfahren (Zoom auf Ziel) | 1,6 · `power3.inOut` |
-| 18,00–22,00 | Spielclip g1 läuft (Sekunde 1,2–5,2 des Clips): Dorfbewohner arbeiten, Tempelplatz frei | Aufnahme trägt die Bewegung | – |
+| 16,40 | Kamera fährt in das Feld hinein, bis das Spiel das Bild füllt; der Feldrand liegt dann 18 px innen wie der rote Bildrand | Hineinfahren (Zoom auf Ziel) | 1,6 · `power3.inOut` |
+| 15,10–22,00 | Spielclip g1 läuft (Sekunde 0,0–6,9 des Clips): Dorfbewohner arbeiten, Tempelplatz frei | Aufnahme trägt die Bewegung | – |
 | 21,00–22,00 | Halten im Clip (keine neue Aktion) | Halten | – |
 
 ### 05 Jeder will mehr — 22,0–29,0 s (7,0 s)
@@ -83,8 +84,8 @@ Stand 14.12.2026 · Grundlage: Storyboard v0.2 (freigegeben) · Bau: HyperFrames
 ### 06 Zeichen — 29,0–32,0 s (3,0 s) · der eine Stopp
 | Zeit | Was passiert | Form/Regel | Dauer · Kurve |
 |---|---|---|---|
-| 29,00 | Harter Schnitt auf g4 (Stadt, Tageslicht kippt in Nacht); **Musik bricht ab** | Stopp | – |
-| 29,20 | Zeile „Dann erscheinen Zeichen am Himmel.“ | ganze Zeile | 0,35 · `power2.out` |
+| 29,00 | Harter Schnitt auf g4 (Stadt, Tageslicht kippt in Nacht; Ausschnitt 1,3× und 160 px tiefer, damit der Tempel unter der Zeile liegt); **Musik bricht ab** | Stopp | – |
+| 29,10 | Zeile „Dann erscheinen Zeichen am Himmel.“ (2,55 s lesbar, braucht 2,5) | ganze Zeile | 0,35 · `power2.out` |
 | 29,40 | Codex-Feld mit Komet und Eule (mx10) gleitet von oben ins Bild und bleibt stehen | Ankommen | 0,6 · `power3.out` |
 | 30,20 | Eulenruf (einziges Geräusch) | – | – |
 | 30,00–32,00 | Halten in der Stille; Zeile 2,6 s sichtbar (braucht 2,5) | Halten | – |
@@ -108,14 +109,14 @@ Stand 14.12.2026 · Grundlage: Storyboard v0.2 (freigegeben) · Bau: HyperFrames
 | 46,20 | Jaguarkrieger am Feldrand wendet sich zum Feld (Spiegelung, ein Schritt) | Spiel, kein Treiben | 0,3 · `power2.out` |
 | 46,50–49,50 | Halten, längste Einstellung; Zeile 4,4 s sichtbar (braucht 2,7) | Halten | – |
 
-### 09 Titel — 49,5–54,0 s (4,5 s)
+### 09 Titel — 49,5–54,4 s (4,9 s)
 | Zeit | Was passiert | Form/Regel | Dauer · Kurve |
 |---|---|---|---|
 | 49,50 | (Übergang) Kamera hebt sich, das Blatt wird kleiner; die Sonnenscheibe kehrt oben zurück | Aufzug | 1,0 · `power2.inOut` |
 | 50,20 | Scheibe sinkt auf die Stufenpyramide und rastet ein: das Spiel-Icon | Ankommen mit Einrasten (gezeichnetes Objekt) | 0,9 · `back.out(1.4)` |
 | 51,10 | Titel „Reiche der Sonne“ | ganze Zeile | 0,35 · `power2.out` |
 | 51,40 | Unterzeile „Echtzeit-Strategie im präkolumbischen Amerika“ | ganze Zeile | 0,35 · `power2.out` |
-| 51,80–54,00 | Standbild; Unterzeile 2,6 s sichtbar (braucht 3,0 → **Musikende darf bis 54,0 klingen; letzte 0,4 s Bild ohne Ton**) | Halten | – |
+| 51,80–54,40 | Standbild; Unterzeile 3,0 s sichtbar (braucht 3,0); Musik klingt bis zum Ende aus | Halten | – |
 
 ## Zwischen den Szenen
 | Wechsel | Art | Kamerabewegung | Was hinüberträgt | Zeit · Kurve |
@@ -133,12 +134,12 @@ Stand 14.12.2026 · Grundlage: Storyboard v0.2 (freigegeben) · Bau: HyperFrames
 1. **Storyboard 01 und 08: „langsames Hineinfahren 2–3 %“** – Bibliothek: Halte sind still, und bei Brand Films führt ein langsamer Push auf jedem Standbild in die Diashow. → Gestrichen; die Bewegung kommt aus den Sonnen, der Linie und der Figur.
 2. **Brand Film: eine Art Wechsel** – das Storyboard mischt Kamerafahrten (Chronik) und Schnitte (Spiel). → Die Chronik ist *eine* Kamerawelt; dort sind die Wechsel Stationen einer Fahrt, keine Übergänge. Im Spiel gilt nur der harte Schnitt. Die Grenze überquert immer ein rotes Element.
 3. **Szene 07 „Schnitte werden schneller“ ohne Zahlen** – Bibliothek: Einheiten verkürzen sich im letzten Viertel deutlich. → Festgelegt: 1,6 / 1,3 / 1,1 / 0,9 / 0,8 s.
-4. **Szene 09: Unterzeile braucht 3,0 s, hat 2,6 s bis Filmende** – → Titel und Unterzeile 0,3 s früher als im Storyboard (51,1 / 51,4 s); mit dem Standbild bis 54,0 ergibt das 2,6 s. **Offen:** entweder so lassen (Unterzeile ist kurz bekannt aus dem Spiel) oder Film auf 54,4 s verlängern. Empfehlung: 54,4 s.
+4. **Szene 09: Unterzeile braucht 3,0 s, hat 2,6 s bis Filmende** – → Titel und Unterzeile 0,3 s früher als im Storyboard (51,1 / 51,4 s); mit dem Standbild bis 54,0 ergibt das 2,6 s. **Entschieden 14.12.2026:** Film auf 54,4 s verlängert.
 5. **Szene 03: vier Figuren nacheinander** – Aufbau soll einzeln lesbar sein (0,3–1,0 s je Stück). → 0,35 s Abstand, im Rahmen.
 6. **Spielclips mit eigener Kamerafahrt plus Zeile** – Regel: Zeile verdeckt nie, was gezeigt wird. → Bildausschnitte aus v0.2 (Armee und Schiffe über der Zeile) gelten für den ganzen Clip; im Test prüfen, dass die Kamerafahrt sie nicht unter die Zeile schiebt.
 
 ## Tempo
-- Summe 54,0 s = Ziel. Mit Empfehlung aus Konflikt 4: 54,4 s.
+- Summe 54,4 s (Konflikt 4 entschieden: verlängert).
 - Wenn zu lang: Halten in 04 (Clip) um bis zu 0,5 s kürzen, nie die Zeilenfenster oder die Stille in 06.
 
 ## Tonplan (Weg B: Motion Design mit Spielaufnahmen)
@@ -153,3 +154,10 @@ Musik trägt den Film. Geräusche nur, wo ein echtes Ding im Bild klingt; kein T
 | 29,00–32,00 | Musik bricht ab | – | – | Schnitt der Musik (keine Datei) |
 
 Musik: Zeitkarte und Prompts in `music-prompts.md`; Pausen und Einsätze werden im Schnitt gesetzt, nicht in Suno.
+
+## Änderungen aus dem Animationstest v0.1 (14.12.2026)
+- Station 02: die zweite Reihe zeigt nur Höhlen und Wanderung; rechts bleibt das Pergament leer, damit der Pfad nicht über ein Feld läuft.
+- Zeile 03 kommt erst bei 11,0 und liegt auf dem Blatt (sonst geht eine Figur beim Schwenk durch die Zeile).
+- Zeile 06 kommt bei 29,1 statt 29,2 (Lesezeit).
+- Alle Zeilen 58 px (Prüfung: eine Größe je Rolle).
+- g4 enger gefasst (1,3×, 160 px tiefer): Tempel unter der Zeile.

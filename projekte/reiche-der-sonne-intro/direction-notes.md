@@ -11,3 +11,5 @@
 - 2026-12-14: Entscheidungen zum Storyboard: (1) Zeilen über dem Spiel **hell direkt auf dem Bild**, kein Pergamentstreifen; (2) Szene 07 **Chronik und Spiel nebeneinander**; (3) Titel-Unterzeile „Echtzeit-Strategie im präkolumbischen Amerika“ **bleibt**. Storyboard v0.2 gebaut.
 - 2026-12-14: Storyboard v0.2 **freigegeben**. Weiter mit Stufe 7 (Bewegung + Ton).
 - 2026-12-14: Bewegungsplan v0.1 (motion-spec.md), Tonplan (vier Geräusche, Musikpause 29–32 s) und vier Suno-Prompts (music-prompts.md) geschrieben; Storyboard v0.3 mit --strict gebaut. Offen: 54,0 oder 54,4 s.
+- 2026-12-14: Bewegungs- und Tonplan **freigegeben**; Film auf **54,4 s** verlängert (Titel-Standbild bis 54,4). Weiter mit Stufe 8 (Animationstest).
+- 2026-12-14: Animationstest v0.1 (Szenen 03–06, Filmzeit 10–32 s) gebaut und gerendert; Render-Check, Schnittstreifen, Aktionsprüfung bestanden. Noch ohne Musik.
